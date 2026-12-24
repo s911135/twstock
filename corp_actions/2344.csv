@@ -1,0 +1,4 @@
+ex_date,type,cash_dividend,stock_dividend,ref_price_before,ref_price_after
+2026-03-27,息,0.5,,96,95.5
+2026-11-18,息,2,,110.5,108.5
+END,2
