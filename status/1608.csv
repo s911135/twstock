@@ -203,4 +203,5 @@ date,limit_up,limit_down,disposition,attention,halted,full_delivery
 2026-12-22,28.2,23.1,0,0,,
 2026-12-23,28.1,23,0,0,,
 2026-12-24,27.85,22.85,0,0,,
-END,204
+2026-12-28,28.1,23,0,0,0,0
+END,205
